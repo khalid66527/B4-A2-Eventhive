@@ -25,10 +25,9 @@
 
 > **নোট:** নিচে লাইভ URL এবং ইন্টারভিউ ভিডিওর জায়গায় ডেমো লিংক দেওয়া আছে—ডিপ্লয় ও ভিডিও আপলোড সম্পন্ন হলে আপনার নিজস্ব লিংক দিয়ে আপডেট করে নেবেন।
 
-- **লাইভ API বেস URL:** `https://demo-eventhive-server.vercel.app` *(ডেমো — পরে আপডেট করতে হবে)*
-- **হেলথ চেক এন্ডপয়েন্ট:** `https://demo-eventhive-server.vercel.app/health` *(ডেমো — পরে আপডেট করতে হবে)*
+- **লাইভ API বেস URL:** [b4-a2-eventhiveserver.vercel.app](https://b4-a2-eventhiveserver.vercel.app/)
+- **হেলথ চেক এন্ডপয়েন্ট:** [b4-a2-eventhiveserver.vercel.app](https://b4-a2-eventhiveserver.vercel.app/health)
 - **GitHub রিপোজিটরি:** [https://github.com/khalid66527/B4-A2-Eventhive](https://github.com/khalid66527/B4-A2-Eventhive)
-- **টেকনিক্যাল ইন্টারভিউ ভিডিও:** `https://drive.google.com/file/d/YOUR_VIDEO_ID_HERE/view?usp=sharing` *(ডেমো — আপনার নিজের ভিডিও লিংক দিন)*
 
 ---
 
@@ -524,47 +523,3 @@ npm start
 ```
 - **এরর কেস:** `400` অবৈধ বুকিং আইডি / ইভেন্টের সময় শেষ · `401` অননুমোদিত · `403` বুকিংয়ের মালিক নন · `404` বুকিং পাওয়া যায়নি · `409` বুকিং আগে থেকেই ক্যানসেল করা হয়েছে
 
----
-
-## ফোল্ডার স্ট্রাকচার
-
-```text
-B4-A2-Eventhive/
-├── .env.example
-├── .gitignore
-├── LICENSE
-├── README.md
-├── package.json
-├── package-lock.json
-├── tsconfig.json
-├── vercel.json
-└── src/
-    ├── app.ts
-    ├── server.ts
-    ├── config/
-    │   ├── db.ts
-    │   └── env.ts
-    ├── middleware/
-    │   ├── auth.middleware.ts
-    │   └── error.middleware.ts
-    ├── modules/
-    │   ├── auth/
-    │   │   ├── auth.controller.ts
-    │   │   ├── auth.route.ts
-    │   │   ├── auth.service.ts
-    │   │   └── auth.validation.ts
-    │   ├── event/
-    │   │   ├── event.controller.ts
-    │   │   ├── event.route.ts
-    │   │   ├── event.service.ts
-    │   │   └── event.validation.ts
-    │   └── booking/
-    │       ├── booking.controller.ts
-    │       ├── booking.route.ts
-    │       ├── booking.service.ts
-    │       └── booking.validation.ts
-    ├── types/
-    │   └── express.d.ts
-    └── utils/
-        └── appError.ts
-```
